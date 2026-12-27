@@ -1,0 +1,12 @@
+[package]
+name = "math-agent-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "One agent runtime, mathematics as plug-in domains: free probability, information geometry and optimal transport as trait impls with theorems as tests"
+repository = "https://github.com/SuperInstance/math-agent-core"
+readme = "README.md"
+keywords = ["agent", "free-probability", "information-geometry", "optimal-transport", "runtime"]
+categories = ["mathematics", "science"]
+
+[dependencies]
